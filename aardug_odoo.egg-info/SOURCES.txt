@@ -1,0 +1,10 @@
+README
+setup.py
+aardug_odoo/__init__.py
+aardug_odoo/__main__.py
+aardug_odoo/main.py
+aardug_odoo.egg-info/PKG-INFO
+aardug_odoo.egg-info/SOURCES.txt
+aardug_odoo.egg-info/dependency_links.txt
+aardug_odoo.egg-info/entry_points.txt
+aardug_odoo.egg-info/top_level.txt
